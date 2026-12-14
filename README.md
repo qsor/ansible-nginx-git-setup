@@ -1,8 +1,4 @@
-<p align="center">
-  <a href="https://ru.hexlet.io">
-    <img src="https://simpleicons.org" alt="Hexlet Logo" width="60" />
-  </a>
-</p>
+
 <h3 align="center">For Hexlet</h3>
 
 ---
