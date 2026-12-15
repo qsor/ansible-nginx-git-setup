@@ -8,3 +8,4 @@
       ansible.builtin.apt:
         name: git
         state: absent
+        purge: true
